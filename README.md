@@ -33,3 +33,13 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Demo at a glance
+
+A browser form exercise with visible name, number and email controls and dedicated validation feedback markup.
+
+**Open the demo.** Open [`index.html`](index.html) in a browser. Keep the sibling styles, scripts and assets with the page.
+
+**What to try.** Try leaving a field empty or using test input to inspect the feedback; do not enter real contact information.
+
+**Project files.** [`main.css`](main.css) · [`script.js`](script.js).
