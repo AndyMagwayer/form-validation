@@ -4,6 +4,19 @@
 This is a simple form validation project built with HTML, CSS, and JavaScript. It provides basic client-side validation for input fields in a form.
  ## Deploy:
 https://orm-validation-magamed.netlify.app/
+
+## Quick manual checks
+
+Use fictional values. [`index.html`](index.html) pairs each of the name, number and email inputs with an `.indicator` element. [`main.css`](main.css) styles the validation state on the surrounding `.input-box`.
+
+| Check | What to look for |
+| --- | --- |
+| Compare an empty email with a malformed sample | Observe the indicator as the field changes. |
+| Enter text in the number field | Check whether its feedback updates independently of email. |
+| Correct an invalid field | Confirm the old feedback is replaced, not left on screen. |
+
+This is a client-side demo; visible feedback is not evidence that data was submitted or validated by a server.
+
 ## Installation
 
 1. Clone the repository:
