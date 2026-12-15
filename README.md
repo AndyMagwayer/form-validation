@@ -1,3 +1,9 @@
+## Trace a field from input to indicator
+
+The page exposes separate `text`, `number` and `email` inputs. Each has its own `input` listener in `script.js`, while `.input-box.valid` and `.input-box.invalid` style the indicator. Use dummy entries and adjust only the field you are testing.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css), [`script.js`](script.js).
+
 # Form Validation
 ![Screen](https://github.com/AndyMagwayer/form-validation/blob/main/Form-Validation-01.png)
 
