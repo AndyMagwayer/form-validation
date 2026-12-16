@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Why a phone value never turns valid
+
+In [`script.js`](script.js), the phone regex accepts at most eight raw digits, but the same handler requires a value at least 14 characters long before marking it valid. On the second digit it inserts `+998 (...)`, which also stops subsequent values from matching the digits-only regex. If you reuse this prototype, validate the normalized digits separately from the formatted display.
