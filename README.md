@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## What the name field accepts
+
+The [name handler](script.js) permits only 3–20 ASCII letters. A plausible name like `Anne-Marie` or `Анна` is rejected, and clearing the field resets the feedback to neutral. Keep this limitation in mind before reusing the exercise for multilingual forms.
