@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Email checks are illustrative, not delivery checks
+
+The email pattern in [script.js](script.js) limits the final suffix to two to four letters and excludes `+` from the local part. Try `demo+tag@example.com` and `demo@example.museum` with made-up values and expect the current indicator to reject them. The demo checks a narrow syntax only; it does not verify a mailbox.
