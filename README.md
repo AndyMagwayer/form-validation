@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## An invalid-looking field does not block submit
+
+The three inputs in [index.html](index.html) are plain text, and [script.js](script.js) applies classes on input but does not cancel form submission. When adapting this as a real form, add validation to the submit path and test submitting with sample invalid values; the red border alone is feedback, not a gate.
