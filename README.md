@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Pair visual indicators with textual feedback
+
+The fields use placeholders and the script toggles `valid` or `invalid` classes on their parents. For a reusable form, add persistent labels and a text explanation associated with each field. Clear the message when the field returns to neutral; the existing color changes do not tell a nonvisual user which field needs attention.
