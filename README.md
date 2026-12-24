@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Field names determine what the form can submit
+
+The three visible inputs in [index.html](index.html) have IDs but no `name` attributes. Even if a field is visually marked valid, its value will not be included in an ordinary form submission. Before adapting the mockup to a real endpoint, assign explicit names and inspect the resulting payload using fictional values.
