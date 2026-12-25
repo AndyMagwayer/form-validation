@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Preserve a focus indicator before custom styling
+
+[main.css](main.css) explicitly removes outlines from both `input` and `button`, with no replacement focus selector. Keyboard users need an independent focus-visible style even when a validation dot is red or green. In a future revision, test the Tab sequence with fictional values and ensure the currently focused control is identifiable before submitting.
