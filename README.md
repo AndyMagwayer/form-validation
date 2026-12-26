@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Check the layout at phone widths
+
+[main.css](main.css) sets `.form` to a fixed width of 500px. At a 320px or 375px viewport, inspect horizontal overflow and verify that all three inputs and their validation indicators remain accessible. A bounded fluid width is a different concern from input validity; adjust layout in a future revision without changing validation rules.
