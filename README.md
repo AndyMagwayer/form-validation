@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Reserve space for the validation dot
+
+[main.css](main.css) places a 15px `.indicator` absolutely at `right: 30px`, but the input padding is 25px on every side. The text can therefore reach beneath the dot. Enter a long fictional value and inspect the final characters; in a future revision reserve extra end padding for the dot plus its inset.
