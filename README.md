@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Define when prefilled fields receive feedback
+
+[script.js](script.js) only attaches `input` listeners to the three fields; no validation function runs initially. If values are populated programmatically during later integration, setting `.value` alone does not fire a native `input` event. Test prefilled fictional values and define an explicit initialization path rather than assuming the indicator already represents their state.
