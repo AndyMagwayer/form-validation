@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Test deletion at the automatic phone prefix boundary
+
+[script.js](script.js) re-inserts the `+998 (...)` prefix whenever the input value reaches exactly two characters, including during deletion. This can make editing through the prefix unexpectedly jump back to a longer value. Test a fictional partially entered number with Backspace in a future revision, and separate display formatting from editing state rather than treating each keystroke as a new prefix.
