@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Check the contrast of typed text separately from status dots
+
+[main.css](main.css) sets the text in both inputs and button to `#666` against the dark `#1d1d1d` page, with transparent backgrounds. Their nominal contrast is only about 2.9:1, below 4.5:1 for ordinary-size text. Use a clearer foreground and check typed fictional values, the submit label and placeholders separately; the red/green status glow does not improve the text contrast.
