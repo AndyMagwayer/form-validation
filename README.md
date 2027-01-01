@@ -33,3 +33,7 @@ Contributions are welcome! If you find any issues or have suggestions for improv
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+## Choose mobile input hints independently of the visual validator
+
+All three controls in [index.html](index.html) use `type="text"`, so the names of the number and email fields do not request specialized virtual keyboards. For a phone-format exercise, use `inputmode="tel"` without losing the punctuation in the value; use `inputmode="email"` for the email field. Test those keyboard hints on a phone separately from [script.js](script.js) validation, using fictional values.
